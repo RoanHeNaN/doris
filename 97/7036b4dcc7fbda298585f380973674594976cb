@@ -1,0 +1,40 @@
+be/src/exprs/function/geo/geo_tobinary.cpp
+  s_cf40af4215d94d::t_f79921393b9357 20-21,23,37-38,41-42,102,111,129,131
+be/benchmark/benchmark_string_append.hpp
+  s_d0da5e2d8d21f1::t_19125953e2265c 1-262
+be/test/exprs/function/geo/geo_types_test.cpp
+  s_cf40af4215d94d::t_f79921393b9357 25-27,2309-2365
+  s_cf40af4215d94d::t_8576543d6072d7 2366
+be/src/exprs/function/geo/geo_tobinary_type.h
+  s_cf40af4215d94d::t_f79921393b9357 19,44
+be/src/exprs/function/geo/geo_types.cpp
+  s_cf40af4215d94d::t_f79921393b9357 21,43,46-47,75-76,78-79,423-431,623-626,814,817,819,821-822,826,829,831,835,837,839-841,843,845,1368,1371,1373,1377,1379,1383,1385,1387-1389,1391,1393-1394,1614-1619
+be/src/exprs/function/function_string_misc.cpp
+  s_cf40af4215d94d::t_f79921393b9357 363-366,373-374,376,379-385,388
+be/benchmark/benchmark_main.cpp
+  s_cf40af4215d94d::t_f79921393b9357 44
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.16",
+  "base_commit_sha": "977036b4dcc7fbda298585f380973674594976cb",
+  "prompts": {},
+  "sessions": {
+    "s_cf40af4215d94d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "a9a99228-3110-4186-a10a-f713d7607dec",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "zhiqiang-hhhh <seuhezhiqiang@163.com>"
+    },
+    "s_d0da5e2d8d21f1": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "a2b56f24-df3e-49e8-8964-08362e2ee073",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "zhiqiang-hhhh <seuhezhiqiang@163.com>"
+    }
+  }
+}
