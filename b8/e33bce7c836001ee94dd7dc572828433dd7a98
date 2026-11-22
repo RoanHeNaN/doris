@@ -1,0 +1,19 @@
+fe/fe-core/src/main/java/org/apache/doris/qe/SessionVariable.java
+  s_10c0f3168a222e::t_3550d3ab64dca4 3585-3587
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.16",
+  "base_commit_sha": "b8e33bce7c836001ee94dd7dc572828433dd7a98",
+  "prompts": {},
+  "sessions": {
+    "s_10c0f3168a222e": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "04a2d8c5-b1fb-4790-bfa4-b2dddf82fe98",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "zhiqiang-hhhh <seuhezhiqiang@163.com>"
+    }
+  }
+}
