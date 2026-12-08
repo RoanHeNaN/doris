@@ -1,0 +1,23 @@
+regression-test/suites/ann_index_p0/ann_search_params_clamp.groovy
+  s_3d43122f9172ad::t_538a29823056a0 33
+regression-test/data/ann_index_p0/ivf_index_test.out
+  s_3d43122f9172ad::t_062a1b817664d3 27-28
+regression-test/data/ann_index_p0/ivf_on_disk_index_test.out
+  s_3d43122f9172ad::t_2445868537ce9c 27-28
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.16",
+  "base_commit_sha": "961c078820ed661cfc6af6196b0630ea24f92f26",
+  "prompts": {},
+  "sessions": {
+    "s_3d43122f9172ad": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a241d5-2f75-7dc1-ae5d-e7ad1cc2b221",
+        "model": "gpt-6-sol"
+      },
+      "human_author": "zhiqiang-hhhh <seuhezhiqiang@163.com>"
+    }
+  }
+}
