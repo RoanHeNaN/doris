@@ -1,0 +1,30 @@
+be/src/storage/index/ann/ann_index_writer.cpp
+  s_4d774d5ca6470a::t_aa60fa4a8430c1 218-226,260-261
+  s_4d774d5ca6470a::t_c2fcf0a942e332 216-217
+be/src/common/config.cpp
+  s_4d774d5ca6470a::t_493bf48940e467 2170-2173
+be/src/common/config.h
+  s_4d774d5ca6470a::t_92bbb7c42c0732 2114-2115
+be/test/storage/index/ann/ann_index_writer_test.cpp
+  s_4d774d5ca6470a::t_1fcb831ac6efcc 1192-1193,1201,1300-1304,1344-1367
+conf/be.conf
+  s_4d774d5ca6470a::t_0726bb7b62e301 71-72
+regression-test/suites/ann_index_p0/ivf_cluster_rows_test.groovy
+  s_4d774d5ca6470a::t_0e5d5648a5f99a 48,54,71-72
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.16",
+  "base_commit_sha": "fbc4936c7ae0a925d6ea5938ce2e9a0d9127f94c",
+  "prompts": {},
+  "sessions": {
+    "s_4d774d5ca6470a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25345-a0d3-7e12-b544-d4392cf8d635",
+        "model": "gpt-6-sol"
+      },
+      "human_author": "zhiqiang-hhhh <seuhezhiqiang@163.com>"
+    }
+  }
+}
