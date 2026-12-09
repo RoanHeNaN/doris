@@ -1,0 +1,23 @@
+be/src/storage/index/ann/ann_index_reader.cpp
+  s_3d43122f9172ad::t_48e18b07f64b26 139,209
+fe/fe-core/src/main/java/org/apache/doris/qe/SessionVariable.java
+  s_3d43122f9172ad::t_88407e0f47f123 1045,3903-3910,6173,7117-7143
+gensrc/thrift/PaloInternalService.thrift
+  s_3d43122f9172ad::t_88407e0f47f123 550-553
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.16",
+  "base_commit_sha": "3c8970b774cc1c874ed7959bfa98b41f0d7c915e",
+  "prompts": {},
+  "sessions": {
+    "s_3d43122f9172ad": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a241d5-2f75-7dc1-ae5d-e7ad1cc2b221",
+        "model": "gpt-6-sol"
+      },
+      "human_author": "zhiqiang-hhhh <seuhezhiqiang@163.com>"
+    }
+  }
+}
