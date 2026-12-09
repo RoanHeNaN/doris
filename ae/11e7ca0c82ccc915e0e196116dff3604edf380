@@ -1,0 +1,23 @@
+fe/fe-core/src/test/java/org/apache/doris/qe/SessionVariablesTest.java
+  s_3d43122f9172ad::t_9216db39f10ac0 395-422
+fe/fe-core/src/main/java/org/apache/doris/qe/SessionVariable.java
+  s_3d43122f9172ad::t_3aecdbcbb3cc4a 3899-3902,3906-3910,7128,7130
+fe/fe-core/src/main/java/org/apache/doris/qe/GlobalVariable.java
+  s_3d43122f9172ad::t_3aecdbcbb3cc4a 42-43
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.16",
+  "base_commit_sha": "ae11e7ca0c82ccc915e0e196116dff3604edf380",
+  "prompts": {},
+  "sessions": {
+    "s_3d43122f9172ad": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a241d5-2f75-7dc1-ae5d-e7ad1cc2b221",
+        "model": "gpt-6-sol"
+      },
+      "human_author": "zhiqiang-hhhh <seuhezhiqiang@163.com>"
+    }
+  }
+}
