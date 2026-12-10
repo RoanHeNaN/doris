@@ -1,0 +1,25 @@
+fe/fe-common/src/main/java/org/apache/doris/common/Config.java
+  s_8920c5c91e7872::t_c92d91eeebd3e5 524-534
+fe/fe-core/src/main/java/org/apache/doris/httpv2/config/WebServerFactoryCustomizerConfig.java
+  s_8920c5c91e7872::t_d6c294a0512cf1 70,100-105,108
+fe/fe-core/src/test/java/org/apache/doris/http/HttpsSniHostCheckTest.java
+  s_8920c5c91e7872::t_4416e62ddff0c8 68,79-81,88,90-94,116,121,131,137-144
+fe/fe-core/src/test/java/org/apache/doris/httpv2/config/WebServerFactoryCustomizerConfigTest.java
+  s_8920c5c91e7872::t_02585d6712ab9a 1-55
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.16",
+  "base_commit_sha": "7ff8153ef26699e42c115f9074715533b6e5336b",
+  "prompts": {},
+  "sessions": {
+    "s_8920c5c91e7872": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "229a6b16-7b1e-49c3-8759-6cb9d3a7054e",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "zhiqiang-hhhh <seuhezhiqiang@163.com>"
+    }
+  }
+}
