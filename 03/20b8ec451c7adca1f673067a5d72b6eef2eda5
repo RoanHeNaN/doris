@@ -1,0 +1,21 @@
+fe/fe-core/src/main/java/org/apache/doris/master/ReportHandler.java
+  s_017fe1b05f9d66::t_9553ee4eedcbd0 1102
+be/src/storage/segment/vertical_segment_writer.cpp
+  s_017fe1b05f9d66::t_9553ee4eedcbd0 191,232
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.16",
+  "base_commit_sha": "0320b8ec451c7adca1f673067a5d72b6eef2eda5",
+  "prompts": {},
+  "sessions": {
+    "s_017fe1b05f9d66": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27ca8-a1cd-72a0-a5da-18b6297588a9",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "zhiqiang-hhhh <seuhezhiqiang@163.com>"
+    }
+  }
+}
