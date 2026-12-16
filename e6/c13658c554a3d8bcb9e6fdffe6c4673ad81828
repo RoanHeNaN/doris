@@ -1,0 +1,23 @@
+build.sh
+  s_017fe1b05f9d66::t_95b9b128f22b46 964
+.gitmodules
+  s_017fe1b05f9d66::t_95b9b128f22b46 27
+run-be-ut.sh
+  s_017fe1b05f9d66::t_95b9b128f22b46 341
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.16",
+  "base_commit_sha": "e6c13658c554a3d8bcb9e6fdffe6c4673ad81828",
+  "prompts": {},
+  "sessions": {
+    "s_017fe1b05f9d66": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27ca8-a1cd-72a0-a5da-18b6297588a9",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "zhiqiang-hhhh <seuhezhiqiang@163.com>"
+    }
+  }
+}
