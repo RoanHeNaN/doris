@@ -1,0 +1,45 @@
+be/test/storage/index/ann/test_data/faiss_1_11/indexes.txt
+  s_017fe1b05f9d66::t_85ad1eb0864134 1-64
+be/test/storage/index/ann/test_data/faiss_1_11/generate.cc
+  s_017fe1b05f9d66::t_b052b5e56453ac 1-156
+be/src/service/doris_main.cpp
+  s_017fe1b05f9d66::t_8ce9a9bc66c0ee 26,458-460
+be/test/storage/index/ann/faiss_vector_index_test.cpp
+  s_017fe1b05f9d66::t_fe78e39c7bce56 36,252-380
+be/src/storage/index/ann/faiss_ann_index.cpp
+  s_017fe1b05f9d66::t_a5b5cac21f6ff1 827-830,1041-1043
+run-be-ut.sh
+  s_017fe1b05f9d66::t_d0b324e0038de0 341
+be/test/storage/index/ann_write_golden.txt
+  s_017fe1b05f9d66::t_90eedcc6e639f7 33-35
+be/src/storage/index/ann/cmake-protect/CMakeLists.txt
+  s_017fe1b05f9d66::t_b622095007d9ff 50-53,57,59-62,64-65,75-76
+be/src/service/CMakeLists.txt
+  s_017fe1b05f9d66::t_53c83f81efa5b6 93
+be/test/storage/index/ann/test_data/faiss_1_11/README.md
+  s_017fe1b05f9d66::t_b85e8b6097059a 1-39
+.gitmodules
+  s_017fe1b05f9d66::t_c6c699c74f6671 27
+build.sh
+  s_017fe1b05f9d66::t_4c2738d70bfe5f 964
+be/test/storage/index/ann_write_golden_test.cpp
+  s_017fe1b05f9d66::t_78fec17a0d4c7e 18-19,25,28,31,127-166,169,261-262,267,269-270,296-297,302-303,309
+contrib/faiss
+  s_017fe1b05f9d66::t_bef6c2b5469bb0 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.16",
+  "base_commit_sha": "86b9c3d02dcc0bd97bbb8cb7b62944db9f26d325",
+  "prompts": {},
+  "sessions": {
+    "s_017fe1b05f9d66": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27ca8-a1cd-72a0-a5da-18b6297588a9",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "zhiqiang-hhhh <seuhezhiqiang@163.com>"
+    }
+  }
+}
