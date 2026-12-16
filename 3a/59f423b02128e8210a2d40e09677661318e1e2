@@ -1,0 +1,46 @@
+be/src/storage/index/ann/faiss_ann_index.cpp
+  s_017fe1b05f9d66::t_cb94003b66af50 828
+  s_017fe1b05f9d66::t_283c2eae3caf08 827,829-830,1041-1043
+be/src/service/doris_main.cpp
+  s_017fe1b05f9d66::t_283c2eae3caf08 26,458-459
+  s_017fe1b05f9d66::t_1f75f9b5eb1512 460
+be/test/storage/index/ann/faiss_vector_index_test.cpp
+  s_017fe1b05f9d66::t_1483e2f5acd9be 367-373
+  s_017fe1b05f9d66::t_e7ea8ea89a241c 277
+  s_017fe1b05f9d66::t_b1e482eb71c5b5 36,282,287-366,374-378
+  s_017fe1b05f9d66::t_ee12528b51f850 252-276,278-281,283-286,379-380
+be/test/storage/index/ann_write_golden_test.cpp
+  s_017fe1b05f9d66::t_f56ea0e2a9a7d3 18-19,25,28,31,127-138,140-145,148-166,169,261-262,267,269-270,296-297,302-303,309
+  s_017fe1b05f9d66::t_e7ea8ea89a241c 139,146-147
+be/src/service/CMakeLists.txt
+  s_017fe1b05f9d66::t_d6a58b99302919 93
+be/src/storage/index/ann/cmake-protect/CMakeLists.txt
+  s_017fe1b05f9d66::t_cb94003b66af50 57
+  s_017fe1b05f9d66::t_283c2eae3caf08 50-53,59-62,64-65
+be/test/storage/index/ann/test_data/faiss_1_11/README.md
+  s_017fe1b05f9d66::t_781e87ab4ff10b 1-39
+be/test/storage/index/ann/test_data/faiss_1_11/generate.cc
+  s_017fe1b05f9d66::t_91c44862bb0f1d 1-156
+be/test/storage/index/ann/test_data/faiss_1_11/indexes.txt
+  s_017fe1b05f9d66::t_bf252f014bf27a 1-64
+be/test/storage/index/ann_write_golden.txt
+  s_017fe1b05f9d66::t_a6b5c1c678f8ee 33-35
+contrib/faiss
+  s_017fe1b05f9d66::t_86106b3c9dd336 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.16",
+  "base_commit_sha": "3a59f423b02128e8210a2d40e09677661318e1e2",
+  "prompts": {},
+  "sessions": {
+    "s_017fe1b05f9d66": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27ca8-a1cd-72a0-a5da-18b6297588a9",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "zhiqiang-hhhh <seuhezhiqiang@163.com>"
+    }
+  }
+}
