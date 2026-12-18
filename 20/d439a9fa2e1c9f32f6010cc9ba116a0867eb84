@@ -1,0 +1,40 @@
+be/test/storage/index/ann_write_golden.txt
+  s_b4033816f1f357::t_b1f906d0d209d0 36-42
+be/src/common/config.cpp
+  s_b4033816f1f357::t_be2d3187c11bff 2197-2200
+conf/be.conf
+  s_b4033816f1f357::t_be2d3187c11bff 73-74
+be/test/storage/index/ann_write_golden_test.cpp
+  s_b4033816f1f357::t_47df22e28a32b4 263-264,269,271,293
+be/test/storage/index/ann/faiss_vector_index_test.cpp
+  s_b4033816f1f357::t_ee8bd509618729 609,618
+  s_b4033816f1f357::t_cbfdaa7d94c3ee 606-607
+  s_b4033816f1f357::t_97265a34b199a8 605
+  s_b4033816f1f357::t_55ab4883815853 639-640
+  s_b4033816f1f357::t_039c9e097b8f92 22,578-596,598-604,608,610-617,619,622-638
+  s_b4033816f1f357::t_abf3562a3ada51 597,620-621
+be/src/common/config.h
+  s_b4033816f1f357::t_be2d3187c11bff 2149-2150
+be/src/storage/index/ann/faiss_ann_index.cpp
+  s_b4033816f1f357::t_65cf56463e5dce 701-704,752-753
+  s_b4033816f1f357::t_cbfdaa7d94c3ee 78-79,93-94
+  s_b4033816f1f357::t_53bf71c1814454 92,95-99,857,1015
+  s_b4033816f1f357::t_be2d3187c11bff 69-77,80-91,100-109,705
+  s_b4033816f1f357::t_9da0c61ca5ce22 826,995
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.16",
+  "base_commit_sha": "20d439a9fa2e1c9f32f6010cc9ba116a0867eb84",
+  "prompts": {},
+  "sessions": {
+    "s_b4033816f1f357": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28827-0237-7ae3-8bd6-a880d0db61cc",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": null
+    }
+  }
+}
